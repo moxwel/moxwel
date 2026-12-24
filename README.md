@@ -1,5 +1,5 @@
 <div align="center">
-  
+
 <h1>👋 Hi! I'm Max</h1>
 
 <h3>Welcome to my profile!</h3>
@@ -8,13 +8,13 @@
 
 </div>
 
-I'm from <a href="https://en.wikipedia.org/wiki/Chile" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Flag_of_Chile.svg" height=13px> **Chile**</a>. I like to _**code**_, _**teach**_ and _**learn**_. I love to build things, and discover new and useful software and tools (better yet if they are Open Source!). And if it doesn't exist... maybe building my own.
+I'm a software engineer from <a href="https://en.wikipedia.org/wiki/Chile" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Flag_of_Chile.svg" height=13px> **Chile**</a>. I like to _**code**_, _**teach**_ and _**learn**_. I love to build things, and discover new and useful software and tools (better yet if they are Open Source!). And if it doesn't exist... maybe building my own.
 
-I'm self-taught, organized, detail-oriented and methodical. Also intuitive and creative. I'm motivated to learn new things and solve problems. Interested in software development, software architecture, databases, UX, and project planning.
+I'm motivated to learn new things and solve problems. Interested in software development, software architecture, databases, UX, and project planning.
 
 > I always avoid leaving things unfinished. When I start something, I finish it.
 
-- 🏛️ I studied: *Software Engineering* at *Universidad Técnica Federico Santa Maria*.
+- 🏛️ I studied: *Software Engineering* at *Universidad Técnica Federico Santa María*.
 - 💬 I understand spanish and english.
 - 💻 [VSCode](https://code.visualstudio.com/), [WSL](https://learn.microsoft.com/en-us/windows/wsl/about) and [KDE](https://kde.org/)<sub>[❤️](https://community.kde.org/Konqi)</sub> enjoyer.
 - ⚡ **Fun fact:** I've never learned how to use Vim (I like to use [micro](https://micro-editor.github.io/) instead ¯\\\_(ツ)\_/¯ ).
@@ -22,15 +22,10 @@ I'm self-taught, organized, detail-oriented and methodical. Also intuitive and c
 
 ## What languages and tools I know?
 
-Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> I have done many things at uni. **Check [my backpack](https://github.com/moxwel/backpack).**
+Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> These are the ones I've used the most, at uni and on my own. There's more in [my backpack](https://github.com/moxwel/backpack) (my uni work), [basics](https://github.com/moxwel/basics) (my tutorials) and [my stars](https://github.com/moxwel?tab=stars).
 
-<details open>
-<summary><h2>🛠 My essentials</h2></summary>
+### Programs
 
-These are some of the software I always use. Check them out! Also, check my [⭐ stars](https://github.com/moxwel?tab=stars) for more software.
-
-<div align="center">
-  
 [![vscode][vscode-badge]][vscode-url]
 [![npp][npp-badge]][npp-url]
 [![terminal][terminal-badge]][terminal-url]
@@ -39,17 +34,16 @@ These are some of the software I always use. Check them out! Also, check my [⭐
 [![ql][ql-badge]][ql-url]
 [![snapdrop][snapdrop-badge]][snapdrop-url]
 [![paint][paint-badge]][paint-url]
-[![wsl][wsl-badge]][wsl-url]
 [![gwsl][gwsl-badge]][gwsl-url]
 [![micro][micro-badge]][micro-url]
 [![zsh][zsh-badge]][zsh-url]
 [![bat][bat-badge]][bat-url]
 
+### Operating systems
+
+[![wsl][wsl-badge]][wsl-url]
+
 <sup>Made with [Shields.IO](https://shields.io/)</sup>
-
-</div>
-
-</details>
 
 <!-- Links -->
 [repos-url]: https://github.com/moxwel?tab=repositories
