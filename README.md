@@ -1,14 +1,12 @@
 <div align="center">
 
-<h1>👋 Hi! I'm Max</h1>
-
-<h3>Welcome to my profile!</h3>
+# 👋 Hi! I'm Max
 
 [![repos][repos-badge]][repos-url] [![gists][gists-badge]][gists-url] [![favs][favs-badge]][favs-url]
 
 </div>
 
-I'm a software engineer from <a href="https://en.wikipedia.org/wiki/Chile" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Flag_of_Chile.svg" height=13px> **Chile**</a>. I like to _**code**_, _**teach**_ and _**learn**_. I love to build things, and discover new and useful software and tools (better yet if they are Open Source!). And if it doesn't exist... maybe building my own.
+I'm a software engineer from <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Flag_of_Chile.svg" alt="Flag of Chile" height="13"> [**Chile**](https://en.wikipedia.org/wiki/Chile). I like to _**code**_, _**teach**_ and _**learn**_. I love discovering new and useful software, better yet if it's open source. And if it doesn't exist... maybe I'll build my own.
 
 I'm motivated to learn new things and solve problems. Interested in software development, software architecture, databases, UX, and project planning.
 
@@ -20,7 +18,28 @@ I'm motivated to learn new things and solve problems. Interested in software dev
 - ⚡ **Fun fact:** I've never learned how to use Vim (I like to use [micro](https://micro-editor.github.io/) instead ¯\\\_(ツ)\_/¯ ).
 - 🐉 **Another** fun fact: I like dragons.
 
-## What languages and tools I know?
+## Things I've built
+
+### KDE Plasma 6 widgets
+
+- [**Process List**](https://github.com/moxwel/processlist-plasmoid): shows CPU, RAM, GPU or VRAM usage and the processes using the most of it.
+- [**Audio Switch**](https://github.com/moxwel/audioswitch-plasmoid): switches the default audio output from the panel.
+- [**Keep Awake**](https://github.com/moxwel/keepawake-plasmoid): toggles Plasma's own sleep and screen lock blocking.
+- [**Falcond Status**](https://github.com/moxwel/falcond-plasmoid): shows whether the falcond gaming daemon is running or has a game active.
+
+### Tools
+
+- [**WinLabeler**](https://github.com/moxwel/winlabeler): creates custom Windows folder icons from your images.
+- [**ENCOGE**](https://github.com/moxwel/encoge): compresses a video to the file size you ask for. I made it to share game clips on Discord.
+- [**blackweb-mouse-config**](https://github.com/moxwel/blackweb-mouse-config): configures Blackweb gaming mice on Windows, macOS and Linux. Made with AI tools, as a reverse engineering experiment.
+- [**skills**](https://github.com/moxwel/skills): teaches AI coding agents my conventions and standards.
+
+### Minecraft resource packs
+
+- [**Advanced Enchantment Tooltips**](https://github.com/moxwel/AdvancedEnchantmentTooltips): explains each enchantment in its tooltip.
+- [**InventorySense**](https://github.com/moxwel/InventorySense): a consistent, Bedrock-like inventory UI.
+
+## What languages and tools do know?
 
 Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> These are the ones I've used the most, at uni and on my own. There's more in [my backpack](https://github.com/moxwel/backpack) (my uni work), [basics](https://github.com/moxwel/basics) (my tutorials) and [my stars](https://github.com/moxwel?tab=stars).
 
