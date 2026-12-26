@@ -54,6 +54,7 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 [![Claude Code][claude-badge]][claude-url]
 [![GitHub Copilot][copilot-badge]][copilot-url]
 [![skills.sh][skillssh-badge]][skillssh-url]
+[![MCP][mcp-badge]][mcp-url]
 
 <details>
 <summary>more...</summary>
@@ -63,6 +64,7 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 [![Antigravity][antigravity-badge]][antigravity-url]
 [![llama.cpp][llamacpp-badge]][llamacpp-url]
 [![Ollama][ollama-badge]][ollama-url]
+[![LM Studio][lmstudio-badge]][lmstudio-url]
 
 </details>
 
@@ -83,10 +85,8 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 [![Portainer][portainer-badge]][portainer-url]
 [![Tailscale][tailscale-badge]][tailscale-url]
 [![GitHub Actions][githubactions-badge]][githubactions-url]
-[![Prometheus][prometheus-badge]][prometheus-url]
+[![Nginx][nginx-badge]][nginx-url]
 [![SSH][ssh-badge]][ssh-url]
-[![Rclone][rclone-badge]][rclone-url]
-[![n8n][n8n-badge]][n8n-url]
 
 </details>
 
@@ -109,6 +109,7 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 [![C++][cpp-badge]][cpp-url]
 [![Go][go-badge]][go-url]
 [![QML][qml-badge]][qml-url]
+[![Lua][lua-badge]][lua-url]
 [![Bash][bash-badge]][bash-url]
 [![SQL][sql-badge]][sql-url]
 [![LaTeX][latex-badge]][latex-url]
@@ -123,7 +124,6 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 [![Next.js][nextjs-badge]][nextjs-url]
 [![FastAPI][fastapi-badge]][fastapi-url]
 [![Tailwind CSS][tailwindcss-badge]][tailwindcss-url]
-[![Node.js][nodejs-badge]][nodejs-url]
 [![Expo][expo-badge]][expo-url]
 
 <details>
@@ -131,9 +131,9 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 
 [![React][react-badge]][react-url]
 [![React Native][reactnative-badge]][reactnative-url]
+[![Node.js][nodejs-badge]][nodejs-url]
 [![Express][express-badge]][express-url]
 [![Spring Boot][spring-badge]][spring-url]
-[![Postman][postman-badge]][postman-url]
 
 </details>
 
@@ -152,7 +152,8 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 <summary>more...</summary>
 
 [![PostgreSQL][postgresql-badge]][postgresql-url]
-[![Redis][redis-badge]][redis-url]
+[![Neo4j][neo4j-badge]][neo4j-url]
+[![gRPC][grpc-badge]][grpc-url]
 
 </details>
 
@@ -164,6 +165,18 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 [![Fedora][fedora-badge]][fedora-url]
 [![Debian][debian-badge]][debian-url]
 [![WSL][wsl-badge]][wsl-url]
+[![VSCode][vscode-badge]][vscode-url]
+[![Git][git-badge]][git-url]
+
+<details>
+<summary>more...</summary>
+
+[![Rclone][rclone-badge]][rclone-url]
+[![n8n][n8n-badge]][n8n-url]
+[![Postman][postman-badge]][postman-url]
+[![Oh My Zsh][zsh-badge]][zsh-url]
+
+</details>
 
 </td>
 </tr>
@@ -183,6 +196,7 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 [go-url]: https://go.dev/
 [php-url]: https://www.php.net/
 [qml-url]: https://doc.qt.io/qt-6/qtqml-index.html
+[lua-url]: https://www.lua.org/
 [bash-url]: https://www.gnu.org/software/bash/
 [sql-url]: https://en.wikipedia.org/wiki/SQL
 [latex-url]: https://www.latex-project.org/
@@ -198,8 +212,9 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 [postman-url]: https://www.postman.com/
 [postgresql-url]: https://www.postgresql.org/
 [mysql-url]: https://www.mysql.com/
+[neo4j-url]: https://neo4j.com/
+[grpc-url]: https://grpc.io/
 [mongodb-url]: https://www.mongodb.com/
-[redis-url]: https://redis.io/
 [rabbitmq-url]: https://www.rabbitmq.com/
 [vscode-url]: https://code.visualstudio.com/
 [micro-url]: https://micro-editor.github.io/
@@ -207,12 +222,14 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 [debian-url]: https://www.debian.org/
 [kde-url]: https://kde.org/plasma-desktop/
 [wsl-url]: https://learn.microsoft.com/en-us/windows/wsl/about
+[zsh-url]: https://ohmyz.sh/
+[git-url]: https://git-scm.com/
 [docker-url]: https://www.docker.com/
 [portainer-url]: https://www.portainer.io/
 [kubernetes-url]: https://kubernetes.io/
 [caddy-url]: https://caddyserver.com/
+[nginx-url]: https://nginx.org/
 [grafana-url]: https://grafana.com/
-[prometheus-url]: https://prometheus.io/
 [cloudflare-url]: https://www.cloudflare.com/
 [tailscale-url]: https://tailscale.com/
 [ssh-url]: https://www.openssh.com/
@@ -224,9 +241,11 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 [copilot-url]: https://github.com/features/copilot
 [skillssh-url]: https://skills.sh/
 [antigravity-url]: https://antigravity.google/
+[mcp-url]: https://modelcontextprotocol.io/
 [gemini-url]: https://gemini.google.com/
 [llamacpp-url]: https://github.com/ggml-org/llama.cpp
 [ollama-url]: https://ollama.com/
+[lmstudio-url]: https://lmstudio.ai/
 
 <!-- Imagenes -->
 [repos-badge]: https://img.shields.io/badge/dynamic/json?color=0090FF&label=Repos&url=https://api.github.com/users/moxwel&query=$.public_repos&cacheSeconds=21600&style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAABmJLR0QAAAAAAAD5Q7t/AAAACXBIWXMAAABgAAAAYADwa0LPAAABI0lEQVRo3u2WsU7DMBCG/0MMMDAg0Q2WTqz0PXgnHoXsSAh4D96gU0cQSjuU8WNJpaqqI7sOuYLuk7LknPi+O1u2FARBNsAN8ASsKKRgjg0t0ACToZK/Bb5KE68Q2LAAroYQeD40+UoBgCY13gp+vJJ0cWgBzCxrroRsa2aXtQLZVfwFgeT3JzVJHQOnuZXYrUBtR4biz3cgBLxJ7oFjXfO7uHQAmAJv3TMda9Iqun+cAw/A91Zo3b0765vHXQC4B+Y98Xk3pkhgtJO4ln97EoeAN3EX8iYEvIlzwJsQ8CYEvAkBb+Iu5E0IeBN3IW9KBJaOebZDCLw6CrykAiV7YCLpXdL1yMkvJM3M7HNfMLsDZvYh6U5So3GWUyvpsS/5IAikH/HDQc2qrSgDAAAAJXRFWHRkYXRlOmNyZWF0ZQAyMDIzLTAxLTI1VDE4OjI5OjE1KzAwOjAwsYSJEgAAACV0RVh0ZGF0ZTptb2RpZnkAMjAyMy0wMS0yNVQxODoyOToxNSswMDowMMDZMa4AAAAASUVORK5CYII=
@@ -240,6 +259,7 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 [go-badge]: ./badges/go.svg
 [php-badge]: ./badges/php.svg
 [qml-badge]: ./badges/qml.svg
+[lua-badge]: ./badges/lua.svg
 [bash-badge]: ./badges/bash.svg
 [sql-badge]: ./badges/sql.svg
 [latex-badge]: ./badges/latex.svg
@@ -255,18 +275,22 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 [postman-badge]: ./badges/postman.svg
 [postgresql-badge]: ./badges/postgresql.svg
 [mysql-badge]: ./badges/mysql.svg
+[neo4j-badge]: ./badges/neo4j.svg
+[grpc-badge]: ./badges/grpc.svg
 [mongodb-badge]: ./badges/mongodb.svg
-[redis-badge]: ./badges/redis.svg
 [rabbitmq-badge]: ./badges/rabbitmq.svg
 [fedora-badge]: ./badges/fedora.svg
 [debian-badge]: ./badges/debian.svg
 [wsl-badge]: ./badges/wsl.svg
+[zsh-badge]: ./badges/zsh.svg
+[vscode-badge]: ./badges/vscode.svg
+[git-badge]: ./badges/git.svg
 [docker-badge]: ./badges/docker.svg
 [portainer-badge]: ./badges/portainer.svg
 [kubernetes-badge]: ./badges/kubernetes.svg
 [caddy-badge]: ./badges/caddy.svg
+[nginx-badge]: ./badges/nginx.svg
 [grafana-badge]: ./badges/grafana.svg
-[prometheus-badge]: ./badges/prometheus.svg
 [cloudflare-badge]: ./badges/cloudflare.svg
 [tailscale-badge]: ./badges/tailscale.svg
 [ssh-badge]: ./badges/ssh.svg
@@ -278,6 +302,8 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 [copilot-badge]: ./badges/copilot.svg
 [skillssh-badge]: ./badges/skillssh.svg
 [antigravity-badge]: ./badges/antigravity.svg
+[mcp-badge]: ./badges/mcp.svg
 [gemini-badge]: ./badges/gemini.svg
 [llamacpp-badge]: ./badges/llamacpp.svg
 [ollama-badge]: ./badges/ollama.svg
+[lmstudio-badge]: ./badges/lmstudio.svg
