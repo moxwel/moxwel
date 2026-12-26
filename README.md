@@ -63,7 +63,7 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 [![OpenCode][opencode-badge]][opencode-url]
 [![Antigravity][antigravity-badge]][antigravity-url]
 [![llama.cpp][llamacpp-badge]][llamacpp-url]
-[![Open WebUI][openwebui-badge]][openwebui-url]
+[![Ollama][ollama-badge]][ollama-url]
 
 </details>
 </details>
@@ -79,15 +79,15 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 [![Docker][docker-badge]][docker-url]
 [![Kubernetes][kubernetes-badge]][kubernetes-url]
 [![Caddy][caddy-badge]][caddy-url]
-[![Portainer][portainer-badge]][portainer-url]
 [![Grafana][grafana-badge]][grafana-url]
 [![Cloudflare][cloudflare-badge]][cloudflare-url]
-[![Tailscale][tailscale-badge]][tailscale-url]
-[![GitHub Actions][githubactions-badge]][githubactions-url]
 
 <details>
 <summary>more...</summary>
 
+[![Portainer][portainer-badge]][portainer-url]
+[![Tailscale][tailscale-badge]][tailscale-url]
+[![GitHub Actions][githubactions-badge]][githubactions-url]
 [![Prometheus][prometheus-badge]][prometheus-url]
 [![SSH][ssh-badge]][ssh-url]
 [![Rclone][rclone-badge]][rclone-url]
@@ -106,13 +106,12 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 
 [![Python][python-badge]][python-url]
 [![TypeScript][typescript-badge]][typescript-url]
-[![JavaScript][javascript-badge]][javascript-url]
 [![Java][java-badge]][java-url]
-[![PHP][php-badge]][php-url]
 
 <details>
 <summary>more...</summary>
 
+[![PHP][php-badge]][php-url]
 [![C][c-badge]][c-url]
 [![C++][cpp-badge]][cpp-url]
 [![Go][go-badge]][go-url]
@@ -130,21 +129,22 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 <td>
 
 <details open>
-<summary><b>Frameworks</b></summary>
+<summary><b>Web</b></summary>
 
-[![React][react-badge]][react-url]
-[![React Native][reactnative-badge]][reactnative-url]
-[![Expo][expo-badge]][expo-url]
 [![Next.js][nextjs-badge]][nextjs-url]
+[![FastAPI][fastapi-badge]][fastapi-url]
 [![Tailwind CSS][tailwindcss-badge]][tailwindcss-url]
 [![Node.js][nodejs-badge]][nodejs-url]
-[![FastAPI][fastapi-badge]][fastapi-url]
+[![Expo][expo-badge]][expo-url]
 
 <details>
 <summary>more...</summary>
 
+[![React][react-badge]][react-url]
+[![React Native][reactnative-badge]][reactnative-url]
 [![Express][express-badge]][express-url]
 [![Spring Boot][spring-badge]][spring-url]
+[![Postman][postman-badge]][postman-url]
 
 </details>
 </details>
@@ -176,30 +176,10 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 <td>
 
 <details open>
-<summary><b>Programs</b></summary>
-
-[![VSCode][vscode-badge]][vscode-url]
-[![Zed][zed-badge]][zed-url]
-[![Git][git-badge]][git-url]
-[![Micro][micro-badge]][micro-url]
-[![Oh My Zsh][zsh-badge]][zsh-url]
-[![Bruno][bruno-badge]][bruno-url]
-[![Postman][postman-badge]][postman-url]
-
-</details>
-
-</td>
-</tr>
-<tr>
-<td>
-
-<details open>
-<summary><b>Operating systems</b></summary>
+<summary><b>Software</b></summary>
 
 [![Fedora][fedora-badge]][fedora-url]
 [![Debian][debian-badge]][debian-url]
-[![KDE Plasma][kde-badge]][kde-url]
-[![Windows 11][windows-badge]][windows-url]
 [![WSL][wsl-badge]][wsl-url]
 
 </details>
@@ -216,7 +196,6 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 [favs-url]: https://github.com/stars/moxwel/lists/software
 [python-url]: https://www.python.org/
 [typescript-url]: https://www.typescriptlang.org/
-[javascript-url]: https://developer.mozilla.org/en-US/docs/Web/JavaScript
 [java-url]: https://openjdk.org/
 [c-url]: https://en.cppreference.com/w/c
 [cpp-url]: https://en.cppreference.com/w/cpp
@@ -235,22 +214,17 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 [express-url]: https://expressjs.com/
 [fastapi-url]: https://fastapi.tiangolo.com/
 [spring-url]: https://spring.io/projects/spring-boot
+[postman-url]: https://www.postman.com/
 [postgresql-url]: https://www.postgresql.org/
 [mysql-url]: https://www.mysql.com/
 [mongodb-url]: https://www.mongodb.com/
 [redis-url]: https://redis.io/
 [rabbitmq-url]: https://www.rabbitmq.com/
 [vscode-url]: https://code.visualstudio.com/
-[zed-url]: https://zed.dev/
-[git-url]: https://git-scm.com/
 [micro-url]: https://micro-editor.github.io/
-[zsh-url]: https://ohmyz.sh/
-[bruno-url]: https://www.usebruno.com/
-[postman-url]: https://www.postman.com/
 [fedora-url]: https://fedoraproject.org/
 [debian-url]: https://www.debian.org/
 [kde-url]: https://kde.org/plasma-desktop/
-[windows-url]: https://www.microsoft.com/windows
 [wsl-url]: https://learn.microsoft.com/en-us/windows/wsl/about
 [docker-url]: https://www.docker.com/
 [portainer-url]: https://www.portainer.io/
@@ -271,7 +245,7 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 [antigravity-url]: https://antigravity.google/
 [gemini-url]: https://gemini.google.com/
 [llamacpp-url]: https://github.com/ggml-org/llama.cpp
-[openwebui-url]: https://openwebui.com/
+[ollama-url]: https://ollama.com/
 
 <!-- Imagenes -->
 [repos-badge]: https://img.shields.io/badge/dynamic/json?color=0090FF&label=Repos&url=https://api.github.com/users/moxwel&query=$.public_repos&cacheSeconds=21600&style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAABmJLR0QAAAAAAAD5Q7t/AAAACXBIWXMAAABgAAAAYADwa0LPAAABI0lEQVRo3u2WsU7DMBCG/0MMMDAg0Q2WTqz0PXgnHoXsSAh4D96gU0cQSjuU8WNJpaqqI7sOuYLuk7LknPi+O1u2FARBNsAN8ASsKKRgjg0t0ACToZK/Bb5KE68Q2LAAroYQeD40+UoBgCY13gp+vJJ0cWgBzCxrroRsa2aXtQLZVfwFgeT3JzVJHQOnuZXYrUBtR4biz3cgBLxJ7oFjXfO7uHQAmAJv3TMda9Iqun+cAw/A91Zo3b0765vHXQC4B+Y98Xk3pkhgtJO4ln97EoeAN3EX8iYEvIlzwJsQ8CYEvAkBb+Iu5E0IeBN3IW9KBJaOebZDCLw6CrykAiV7YCLpXdL1yMkvJM3M7HNfMLsDZvYh6U5So3GWUyvpsS/5IAikH/HDQc2qrSgDAAAAJXRFWHRkYXRlOmNyZWF0ZQAyMDIzLTAxLTI1VDE4OjI5OjE1KzAwOjAwsYSJEgAAACV0RVh0ZGF0ZTptb2RpZnkAMjAyMy0wMS0yNVQxODoyOToxNSswMDowMMDZMa4AAAAASUVORK5CYII=
@@ -279,7 +253,6 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 [favs-badge]: ./badges/favs.svg
 [python-badge]: ./badges/python.svg
 [typescript-badge]: ./badges/typescript.svg
-[javascript-badge]: ./badges/javascript.svg
 [java-badge]: ./badges/java.svg
 [c-badge]: ./badges/c.svg
 [cpp-badge]: ./badges/cpp.svg
@@ -298,22 +271,14 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 [express-badge]: ./badges/express.svg
 [fastapi-badge]: ./badges/fastapi.svg
 [spring-badge]: ./badges/spring.svg
+[postman-badge]: ./badges/postman.svg
 [postgresql-badge]: ./badges/postgresql.svg
 [mysql-badge]: ./badges/mysql.svg
 [mongodb-badge]: ./badges/mongodb.svg
 [redis-badge]: ./badges/redis.svg
 [rabbitmq-badge]: ./badges/rabbitmq.svg
-[vscode-badge]: ./badges/vscode.svg
-[zed-badge]: ./badges/zed.svg
-[git-badge]: ./badges/git.svg
-[micro-badge]: ./badges/micro.svg
-[zsh-badge]: ./badges/zsh.svg
-[bruno-badge]: ./badges/bruno.svg
-[postman-badge]: ./badges/postman.svg
 [fedora-badge]: ./badges/fedora.svg
 [debian-badge]: ./badges/debian.svg
-[kde-badge]: ./badges/kde.svg
-[windows-badge]: ./badges/windows.svg
 [wsl-badge]: ./badges/wsl.svg
 [docker-badge]: ./badges/docker.svg
 [portainer-badge]: ./badges/portainer.svg
@@ -334,4 +299,4 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 [antigravity-badge]: ./badges/antigravity.svg
 [gemini-badge]: ./badges/gemini.svg
 [llamacpp-badge]: ./badges/llamacpp.svg
-[openwebui-badge]: ./badges/openwebui.svg
+[ollama-badge]: ./badges/ollama.svg
