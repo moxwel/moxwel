@@ -47,7 +47,7 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 
 <table>
 <tr>
-<td>
+<td width="49%" valign="top">
 
 <details open>
 <summary><b>AI tools</b></summary>
@@ -69,9 +69,7 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 </details>
 
 </td>
-</tr>
-<tr>
-<td>
+<td width="49%" valign="top">
 
 <details open>
 <summary><b>Servers</b></summary>
@@ -99,7 +97,7 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 </td>
 </tr>
 <tr>
-<td>
+<td width="49%" valign="top">
 
 <details open>
 <summary><b>Languages</b></summary>
@@ -124,9 +122,7 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 </details>
 
 </td>
-</tr>
-<tr>
-<td>
+<td width="49%" valign="top">
 
 <details open>
 <summary><b>Web</b></summary>
@@ -152,7 +148,7 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 </td>
 </tr>
 <tr>
-<td>
+<td width="49%" valign="top">
 
 <details open>
 <summary><b>Databases and messaging</b></summary>
@@ -171,9 +167,7 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 </details>
 
 </td>
-</tr>
-<tr>
-<td>
+<td width="49%" valign="top">
 
 <details open>
 <summary><b>Software</b></summary>
