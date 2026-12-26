@@ -49,8 +49,7 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 <tr>
 <td width="49%" valign="top">
 
-<details open>
-<summary><b>AI tools</b></summary>
+### AI tools
 
 [![Claude Code][claude-badge]][claude-url]
 [![GitHub Copilot][copilot-badge]][copilot-url]
@@ -66,13 +65,11 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 [![Ollama][ollama-badge]][ollama-url]
 
 </details>
-</details>
 
 </td>
 <td width="49%" valign="top">
 
-<details open>
-<summary><b>Servers</b></summary>
+### Servers
 
 [![Docker][docker-badge]][docker-url]
 [![Kubernetes][kubernetes-badge]][kubernetes-url]
@@ -92,15 +89,13 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 [![n8n][n8n-badge]][n8n-url]
 
 </details>
-</details>
 
 </td>
 </tr>
 <tr>
 <td width="49%" valign="top">
 
-<details open>
-<summary><b>Languages</b></summary>
+### Languages
 
 [![Python][python-badge]][python-url]
 [![TypeScript][typescript-badge]][typescript-url]
@@ -119,13 +114,11 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 [![LaTeX][latex-badge]][latex-url]
 
 </details>
-</details>
 
 </td>
 <td width="49%" valign="top">
 
-<details open>
-<summary><b>Web</b></summary>
+### Web
 
 [![Next.js][nextjs-badge]][nextjs-url]
 [![FastAPI][fastapi-badge]][fastapi-url]
@@ -143,15 +136,13 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 [![Postman][postman-badge]][postman-url]
 
 </details>
-</details>
 
 </td>
 </tr>
 <tr>
 <td width="49%" valign="top">
 
-<details open>
-<summary><b>Databases and messaging</b></summary>
+### Databases and messaging
 
 [![MongoDB][mongodb-badge]][mongodb-url]
 [![MySQL][mysql-badge]][mysql-url]
@@ -164,19 +155,15 @@ Well... <sub>a little bit of this...</sub> <sup>a little bit of that...</sup> Th
 [![Redis][redis-badge]][redis-url]
 
 </details>
-</details>
 
 </td>
 <td width="49%" valign="top">
 
-<details open>
-<summary><b>Software</b></summary>
+### Software
 
 [![Fedora][fedora-badge]][fedora-url]
 [![Debian][debian-badge]][debian-url]
 [![WSL][wsl-badge]][wsl-url]
-
-</details>
 
 </td>
 </tr>
