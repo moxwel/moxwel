@@ -8,7 +8,7 @@
 
 I'm a software engineer from <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Flag_of_Chile.svg" alt="Flag of Chile" height="13"> [**Chile**](https://en.wikipedia.org/wiki/Chile). I like to _**code**_, _**teach**_ and _**learn**_. I love discovering new and useful software, better yet if it's open source. And if it doesn't exist... maybe I'll build my own.
 
-I'm motivated to learn new things and solve problems. Interested in software development, software architecture, databases, UX, and project planning.
+I'm motivated to learn new things and solve problems. Interested in software development, software architecture, databases, user interfaces and UX, and project planning.
 
 > I always avoid leaving things unfinished. When I start something, I finish it.
 
